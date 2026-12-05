@@ -1,0 +1,75 @@
+{
+  "pipeline_execution_seconds": 1.596,
+  "data_quality": {
+    "total_spatial_units": 100,
+    "crs": "EPSG:4326",
+    "metric_crs": "EPSG:32643",
+    "cell_area_sqkm_mean": 10.803,
+    "missing_values_count": 0,
+    "completeness_pct": 100.0,
+    "osm_elements_ingested": 5629,
+    "elevation_samples_ingested": 400,
+    "era5_spatial_samples_ingested": 16
+  },
+  "distributions": {
+    "flood_category_counts": {
+      "Moderate": 60,
+      "Lower": 32,
+      "Moderate-High": 8
+    },
+    "heat_category_counts": {
+      "Moderate": 65,
+      "Lower": 16,
+      "Moderate-High": 16,
+      "High": 3
+    },
+    "flood_hotspot_cells": 8,
+    "flood_hotspot_population": 1555367,
+    "heat_hotspot_cells": 19,
+    "heat_hotspot_population": 3462012,
+    "dual_hotspot_cells": 8,
+    "total_estimated_population": 9548762
+  },
+  "bcap_validation": {
+    "flood_ref_cell_count": 13,
+    "flood_ref_mean_score": 39.24,
+    "flood_nonref_mean_score": 30.64,
+    "flood_top35_overlap_pct": 61.5,
+    "heat_ref_cell_count": 7,
+    "heat_ref_mean_score": 45.42,
+    "heat_nonref_mean_score": 39.05,
+    "heat_ref_mean_lst_c": 32.61,
+    "heat_nonref_mean_lst_c": 32.47,
+    "heat_top35_overlap_pct": 57.1
+  },
+  "sensitivity_analysis": [
+    {
+      "scheme": "Baseline (0.50 / 0.30 / 0.20)",
+      "flood_spearman_r": 1.0,
+      "flood_top20_overlap_pct": 100.0,
+      "heat_spearman_r": 1.0,
+      "heat_top20_overlap_pct": 100.0
+    },
+    {
+      "scheme": "Equal (0.34 / 0.33 / 0.33)",
+      "flood_spearman_r": 0.9687,
+      "flood_top20_overlap_pct": 95.0,
+      "heat_spearman_r": 0.9813,
+      "heat_top20_overlap_pct": 90.0
+    },
+    {
+      "scheme": "Hazard-Heavy (0.60 / 0.25 / 0.15)",
+      "flood_spearman_r": 0.9875,
+      "flood_top20_overlap_pct": 75.0,
+      "heat_spearman_r": 0.9894,
+      "heat_top20_overlap_pct": 95.0
+    },
+    {
+      "scheme": "Exposure-Vuln (0.40 / 0.35 / 0.25)",
+      "flood_spearman_r": 0.9852,
+      "flood_top20_overlap_pct": 95.0,
+      "heat_spearman_r": 0.9911,
+      "heat_top20_overlap_pct": 95.0
+    }
+  ]
+}

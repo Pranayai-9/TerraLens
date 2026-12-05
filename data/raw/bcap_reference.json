@@ -1,0 +1,176 @@
+{
+  "source": "Bengaluru Climate Action and Resilience Plan (BCAP, BBMP/WRI/C40) & KSNDMC",
+  "historical_flood_events_2013_2020": 1167,
+  "flood_vulnerable_locations_identified": 372,
+  "mean_temp_increase_per_decade_since_1975_c": 0.23,
+  "annual_heat_or_severe_heatwave_days_1975_2022": 60,
+  "urban_rural_nighttime_lst_diff_c": 1.5,
+  "high_lst_reference_areas": [
+    "Peenya Industrial Area",
+    "Hebbal",
+    "Nagarabhavi",
+    "Chickpet / Majestic"
+  ],
+  "flood_reference_areas": [
+    "Hebbal",
+    "Chickpet / Majestic",
+    "Koramangala",
+    "Bellandur",
+    "Varthur",
+    "Whitefield",
+    "Mahadevapura",
+    "Bommanahalli",
+    "Yelahanka",
+    "Indiranagar",
+    "Electronic City",
+    "Kengeri",
+    "KR Puram",
+    "Bannerghatta / Hulimavu"
+  ],
+  "anchors": [
+    {
+      "name": "Peenya Industrial Area",
+      "zone": "Dasarahalli / West",
+      "lat": 13.0285,
+      "lon": 77.5197,
+      "bcap_heat_ref": true,
+      "bcap_flood_ref": false
+    },
+    {
+      "name": "Hebbal",
+      "zone": "Yelahanka / North",
+      "lat": 13.0354,
+      "lon": 77.5988,
+      "bcap_heat_ref": true,
+      "bcap_flood_ref": true
+    },
+    {
+      "name": "Nagarabhavi",
+      "zone": "RR Nagar / West",
+      "lat": 12.9592,
+      "lon": 77.5082,
+      "bcap_heat_ref": true,
+      "bcap_flood_ref": false
+    },
+    {
+      "name": "Chickpet / Majestic",
+      "zone": "Central / West",
+      "lat": 12.9698,
+      "lon": 77.575,
+      "bcap_heat_ref": true,
+      "bcap_flood_ref": true
+    },
+    {
+      "name": "Koramangala",
+      "zone": "South-East",
+      "lat": 12.9352,
+      "lon": 77.6245,
+      "bcap_heat_ref": false,
+      "bcap_flood_ref": true
+    },
+    {
+      "name": "Bellandur",
+      "zone": "Mahadevapura / East",
+      "lat": 12.9279,
+      "lon": 77.6762,
+      "bcap_heat_ref": false,
+      "bcap_flood_ref": true
+    },
+    {
+      "name": "Varthur",
+      "zone": "Mahadevapura / East",
+      "lat": 12.9406,
+      "lon": 77.74,
+      "bcap_heat_ref": false,
+      "bcap_flood_ref": true
+    },
+    {
+      "name": "Whitefield",
+      "zone": "Mahadevapura / East",
+      "lat": 12.9698,
+      "lon": 77.7499,
+      "bcap_heat_ref": true,
+      "bcap_flood_ref": true
+    },
+    {
+      "name": "Mahadevapura",
+      "zone": "East",
+      "lat": 12.9917,
+      "lon": 77.6974,
+      "bcap_heat_ref": true,
+      "bcap_flood_ref": true
+    },
+    {
+      "name": "Bommanahalli",
+      "zone": "South",
+      "lat": 12.903,
+      "lon": 77.624,
+      "bcap_heat_ref": false,
+      "bcap_flood_ref": true
+    },
+    {
+      "name": "Yelahanka",
+      "zone": "North",
+      "lat": 13.1007,
+      "lon": 77.5963,
+      "bcap_heat_ref": false,
+      "bcap_flood_ref": true
+    },
+    {
+      "name": "Jayanagar",
+      "zone": "South",
+      "lat": 12.9299,
+      "lon": 77.5824,
+      "bcap_heat_ref": false,
+      "bcap_flood_ref": false
+    },
+    {
+      "name": "Indiranagar",
+      "zone": "East",
+      "lat": 12.9784,
+      "lon": 77.6408,
+      "bcap_heat_ref": false,
+      "bcap_flood_ref": true
+    },
+    {
+      "name": "Electronic City",
+      "zone": "South",
+      "lat": 12.8452,
+      "lon": 77.6602,
+      "bcap_heat_ref": true,
+      "bcap_flood_ref": true
+    },
+    {
+      "name": "Kengeri",
+      "zone": "RR Nagar / South-West",
+      "lat": 12.9077,
+      "lon": 77.482,
+      "bcap_heat_ref": false,
+      "bcap_flood_ref": true
+    },
+    {
+      "name": "KR Puram",
+      "zone": "East",
+      "lat": 13.0012,
+      "lon": 77.6961,
+      "bcap_heat_ref": true,
+      "bcap_flood_ref": true
+    },
+    {
+      "name": "Bannerghatta / Hulimavu",
+      "zone": "South",
+      "lat": 12.874,
+      "lon": 77.596,
+      "bcap_heat_ref": false,
+      "bcap_flood_ref": true
+    },
+    {
+      "name": "Malleshwaram",
+      "zone": "West",
+      "lat": 13.0031,
+      "lon": 77.5643,
+      "bcap_heat_ref": false,
+      "bcap_flood_ref": false
+    }
+  ]
+}
