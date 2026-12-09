@@ -1,0 +1,174 @@
+{
+  "ground_truth_status": {
+    "loaded_datasets": [],
+    "missing_datasets": [
+      {
+        "key": "ksndmc_flood",
+        "expected_path": "C:\\Users\\ASUS\\TerraLens\\data\\raw\\ground_truth\\ksndmc_flood_incidents.csv",
+        "required_cols": [
+          "lat",
+          "lon",
+          "incident_count"
+        ],
+        "source": "KSNDMC Historical Flood Incident Records"
+      },
+      {
+        "key": "bbmp_waterlogging",
+        "expected_path": "C:\\Users\\ASUS\\TerraLens\\data\\raw\\ground_truth\\bbmp_waterlogging_complaints.csv",
+        "required_cols": [
+          "lat",
+          "lon",
+          "complaint_count"
+        ],
+        "source": "BBMP Sahaaya / OpenCity Waterlogging Complaints"
+      },
+      {
+        "key": "satellite_lst",
+        "expected_path": "C:\\Users\\ASUS\\TerraLens\\data\\raw\\ground_truth\\satellite_lst_bengaluru.csv",
+        "required_cols": [
+          "lat",
+          "lon",
+          "lst_c"
+        ],
+        "source": "MODIS MOD11A2 / Landsat 8-9 Land Surface Temperature"
+      },
+      {
+        "key": "heat_health",
+        "expected_path": "C:\\Users\\ASUS\\TerraLens\\data\\raw\\ground_truth\\heat_stress_health_records.csv",
+        "required_cols": [
+          "lat",
+          "lon",
+          "heat_cases"
+        ],
+        "source": "IDSP / BBMP Heat-Stress Health Records"
+      }
+    ]
+  },
+  "baseline_weights": {
+    "H": 0.5,
+    "E": 0.3,
+    "V": 0.2
+  },
+  "flood": {
+    "target": "bcap_flood_ref",
+    "is_binary": true,
+    "n_spatial_folds": 4,
+    "recommended_weights": {
+      "H": 0.5014,
+      "E": 0.341,
+      "V": 0.1576
+    },
+    "baseline_cv_metrics": {
+      "roc_auc": 0.6844,
+      "top20_recall": 0.3846,
+      "brier_score": 0.1427
+    },
+    "tuned_cv_metrics": {
+      "roc_auc": 0.6888,
+      "top20_recall": 0.3846,
+      "brier_score": 0.1434
+    },
+    "random_forest_cv_metrics": {
+      "roc_auc": 0.6879,
+      "top20_recall": 0.2308,
+      "brier_score": 0.1175
+    },
+    "top_indicator_importances": [
+      {
+        "indicator": "f_ind_critical_infra",
+        "importance": 0.1785
+      },
+      {
+        "indicator": "f_ind_pop_density",
+        "importance": 0.1381
+      },
+      {
+        "indicator": "f_ind_heavy_rain_days",
+        "importance": 0.1298
+      },
+      {
+        "indicator": "f_ind_impervious",
+        "importance": 0.119
+      },
+      {
+        "indicator": "f_ind_low_ndvi",
+        "importance": 0.1128
+      },
+      {
+        "indicator": "f_ind_extreme_rain",
+        "importance": 0.0946
+      },
+      {
+        "indicator": "f_ind_low_elevation",
+        "importance": 0.0813
+      },
+      {
+        "indicator": "f_ind_topo_depression",
+        "importance": 0.0803
+      },
+      {
+        "indicator": "f_ind_drain_density",
+        "importance": 0.0656
+      }
+    ]
+  },
+  "heat": {
+    "target": "bcap_heat_ref",
+    "is_binary": true,
+    "n_spatial_folds": 4,
+    "recommended_weights": {
+      "H": 0.4815,
+      "E": 0.1155,
+      "V": 0.403
+    },
+    "baseline_cv_metrics": {
+      "roc_auc": 0.6175,
+      "top20_recall": 0.2857,
+      "brier_score": 0.1814
+    },
+    "tuned_cv_metrics": {
+      "roc_auc": 0.576,
+      "top20_recall": 0.4286,
+      "brier_score": 0.2164
+    },
+    "random_forest_cv_metrics": {
+      "roc_auc": 0.7097,
+      "top20_recall": 0.5714,
+      "brier_score": 0.0644
+    },
+    "top_indicator_importances": [
+      {
+        "indicator": "h_ind_built_hub",
+        "importance": 0.2328
+      },
+      {
+        "indicator": "h_ind_critical_infra",
+        "importance": 0.1375
+      },
+      {
+        "indicator": "h_ind_lst_summer",
+        "importance": 0.1336
+      },
+      {
+        "indicator": "h_ind_mean_tmax",
+        "importance": 0.1152
+      },
+      {
+        "indicator": "h_ind_low_ndvi",
+        "importance": 0.1135
+      },
+      {
+        "indicator": "h_ind_hot_days",
+        "importance": 0.0983
+      },
+      {
+        "indicator": "h_ind_pop_density",
+        "importance": 0.0874
+      },
+      {
+        "indicator": "h_ind_impervious",
+        "importance": 0.0818
+      }
+    ]
+  }
+}

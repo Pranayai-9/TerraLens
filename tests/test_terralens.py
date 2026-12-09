@@ -45,6 +45,12 @@ def test_processed_outputs_and_explainability():
     exp = explain_location_risk(top_flood, hazard="flood")
     assert len(exp["top_factors"]) == 4
     assert len(exp["recommendations"]) >= 1
+    first_rec = exp["recommendations"][0]
+    for key in ("id", "title", "trigger", "action", "diagram_key", "expected_impact", "steps", "research_basis"):
+        assert key in first_rec
+    assert len(first_rec["steps"]) >= 2
+    assert "image_detail" in first_rec["steps"][0]
+    assert len(first_rec["research_basis"]) >= 1
 
     with open(DATA_PROCESSED_DIR / "validation_summary.json", "r", encoding="utf-8") as f:
         val = json.load(f)
@@ -72,4 +78,20 @@ def test_gis_map_builder():
         m = build_bengaluru_climate_map(gdf, active_hazard=hazard)
         html_str = m.get_root().render()
         assert "leaflet" in html_str.lower()
+
+
+def test_fastapi_backend_endpoints():
+    from fastapi.testclient import TestClient
+    from backend.main import app
+
+    client = TestClient(app)
+    assert client.get("/api/health").status_code == 200
+    assert client.get("/api/summary").status_code == 200
+    areas = client.get("/api/areas").json()
+    assert len(areas["features"]) == 100
+    cid = areas["features"][0]["properties"]["cell_id"]
+    detail = client.get(f"/api/areas/{cid}").json()
+    assert "flood" in detail and "heat" in detail
+    assert client.get("/api/overlays/buildings").status_code == 200
+    assert client.get("/api/drivers").status_code == 200
 
