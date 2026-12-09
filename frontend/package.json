@@ -10,6 +10,7 @@
     "test": "node --test src/riskUtils.test.ts"
   },
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "lucide-react": "^0.468.0",
     "maplibre-gl": "^4.7.1",
     "react": "^18.3.1",
