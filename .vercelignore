@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+tests/
+docs/
+bengaluru_hazard_map.html
+app.py
+test_map.py
+frontend/node_modules/
