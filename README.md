@@ -11,6 +11,14 @@
 
 ---
 
+## TerraLens v3 design
+
+The Day 02 documentation records the planned Bengaluru and Bellandur–Mahadevapura architecture and the conditions for releasing pilot products.
+
+- [System architecture](docs/ARCHITECTURE_V3.md) and [technical decisions](docs/TECHNICAL_DECISIONS.md)
+- [MVP scope](docs/MVP_SCOPE.md) and [development roadmap](docs/DEVELOPMENT_ROADMAP.md)
+- [Data architecture](docs/DATA_ARCHITECTURE.md) and [API contracts](docs/API_CONTRACTS.md)
+
 ## 🎯 Product Philosophy: Three Central Questions
 
 Rather than acting as a generic weather dashboard, **TerraLens** converts scattered climate, terrain, demographic, and urban-infrastructure datasets into explainable spatial intelligence:
