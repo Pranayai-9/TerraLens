@@ -1,5 +1,6 @@
 -r requirements.txt
 geopandas>=0.14.0
+rasterio>=1.4,<2
 shapely>=2.0.0
 xarray>=2023.6.0
 scipy>=1.11.0
